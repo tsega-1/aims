@@ -1,0 +1,401 @@
+sku,title,description,category,material,origin_district,price_rwf,artisan_id
+MIR-BSK-0001,Brown Banana Fiber Serving Basket,"Handcrafted by Mukeshimana Collective in Nyagatare district, this brown serving basket is made from banana fiber.",basketry,banana fiber,Nyagatare,24500,A045
+MIR-BSK-0002,Heritage Lidded Basket in Raffia,"Handcrafted by Amata Coop in Kicukiro district, this ivory lidded basket is made from raffia.",basketry,raffia,Kicukiro,21000,A001
+MIR-BSK-0003,Hand-stitched Banana Fiber Lidded Basket from Huye,"Made in Huye, this lidded basket by Inzozi Crafts features charcoal banana fiber finished by hand.",basketry,banana fiber,Huye,6500,A035
+MIR-HDC-0004,"Huye Imigongo Panel, Brown","Made in Huye, this imigongo panel by Mukeshimana Collective features brown sisal finished by hand.",home-decor,sisal,Huye,23000,A045
+MIR-BSK-0005,Handwoven Coaster Set in Banana Fiber,"Made in Gicumbi, this coaster set by Nsanzimana Leather Works features black banana fiber finished by hand.",basketry,banana fiber,Gicumbi,8000,A025
+MIR-HDC-0006,Traditional Tapestry in Sisal,"A traditional tapestry in navy sisal, produced by Umuhoza Crafts using traditional Rwandan techniques.",home-decor,sisal,Rutsiro,80000,A008
+MIR-APP-0007,Contemporary Jacket in Cotton,"Made in Kayonza, this jacket by Cyusa Leather Works features emerald cotton finished by hand.",apparel,cotton,Kayonza,16500,A047
+MIR-LTH-0008,Ochre Suede Satchel,"A minimalist satchel in ochre suede, produced by Nshimiyimana Weavers using traditional Rwandan techniques.",leather,suede,Rwamagana,34500,A029
+MIR-HDC-0009,Tan Sisal Soapstone Bowl,"A rustic soapstone bowl in tan sisal, produced by Icyerekezo Studio using traditional Rwandan techniques.",home-decor,sisal,Kamonyi,37000,A049
+MIR-HDC-0010,Handwoven Cushion Cover in Sisal,"A handwoven cushion cover in tan sisal, produced by Imvura Studio using traditional Rwandan techniques.",home-decor,sisal,Kamonyi,99500,A010
+MIR-JWL-0011,"Nyanza Cuff, Black","Handcrafted by Kamanzi Artisans in Nyanza district, this black cuff is made from copper.",jewellery,copper,Nyanza,11000,A043
+MIR-JWL-0012,Burgundy Bone Choker,"A traditional choker in burgundy bone, produced by Umuhoza Studio using traditional Rwandan techniques.",jewellery,bone,Huye,8500,A037
+MIR-APP-0013,Brown Cotton Scarf,"Made in Ruhango, this scarf by Imvura Weavers features brown cotton finished by hand.",apparel,cotton,Ruhango,27000,A040
+MIR-HDC-0014,Refined Tapestry in Woven Fiber,"A refined tapestry in burgundy woven fiber, produced by Icyerekezo Studio using traditional Rwandan techniques.",home-decor,woven fiber,Nyamasheke,66500,A049
+MIR-JWL-0015,Classic Wood Beads Bangle from Nyamagabe,"Handcrafted by Murenzi Studio in Nyamagabe district, this navy bangle is made from wood beads.",jewellery,wood beads,Nyamagabe,43500,A046
+MIR-BSK-0016,Burgundy Raffia Coaster Set,"A minimalist coaster set in burgundy raffia, produced by Nsanzimana Leather Works using traditional Rwandan techniques.",basketry,raffia,Rubavu,24000,A025
+MIR-HDC-0017,Artisan Imigongo Panel in Woven Fiber,"Made in Nyagatare, this imigongo panel by Ubumwe Studio features tan woven fiber finished by hand.",home-decor,woven fiber,Nyagatare,74500,A002
+MIR-JWL-0018,Artisan Cuff in Brass,"Made in Gasabo, this cuff by Murenzi Coop features tan brass finished by hand.",jewellery,brass,Gasabo,26000,A019
+MIR-BSK-0019,Traditional Raffia Plant Holder from Nyanza,"A traditional plant holder in sand raffia, produced by Urugo Workshop using traditional Rwandan techniques.",basketry,raffia,Nyanza,24500,A016
+MIR-APP-0020,Artisan Skirt in Wool Blend,"Handcrafted by Icyerekezo Studio in Rubavu district, this tan skirt is made from wool blend.",apparel,wool blend,Rubavu,23500,A049
+MIR-HDC-0021,Handwoven Cushion Cover in Carved Wood,"Handcrafted by Nziza Designs in Gasabo district, this brown cushion cover is made from carved wood.",home-decor,carved wood,Gasabo,40000,A004
+MIR-LTH-0022,Classic Belt in Vegetable-Tanned Leather,"Handcrafted by Nyirahabimana Leather Works in Nyabihu district, this emerald belt is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Nyabihu,55000,A041
+MIR-HDC-0023,Rustic Table Lamp in Carved Wood,"Handcrafted by Icyerekezo Studio in Kamonyi district, this ivory table lamp is made from carved wood.",home-decor,carved wood,Kamonyi,9500,A049
+MIR-APP-0024,Sand Cotton Poncho,"Handcrafted by Imvura Weavers in Nyarugenge district, this sand poncho is made from cotton.",apparel,cotton,Nyarugenge,38000,A040
+MIR-JWL-0025,Ochre Brass Ring,"Made in Nyabihu, this ring by Agaciro Designs features ochre brass finished by hand.",jewellery,brass,Nyabihu,44500,A038
+MIR-LTH-0026,Contemporary Wallet in Suede,"Made in Muhanga, this wallet by Imvura Studio features sand suede finished by hand.",leather,suede,Muhanga,64000,A010
+MIR-LTH-0027,Burgundy Suede Keyring,"Made in Musanze, this keyring by Turikumwe Weavers features burgundy suede finished by hand.",leather,suede,Musanze,27500,A013
+MIR-HDC-0028,Tan Carved Wood Cowhide Rug,"A minimalist cowhide rug in tan carved wood, produced by Iradukunda Crafts using traditional Rwandan techniques.",home-decor,carved wood,Nyanza,47500,A036
+MIR-HDC-0029,Navy Woven Fiber Cushion Cover,"Handcrafted by Byukusenge Studio in Nyamasheke district, this navy cushion cover is made from woven fiber.",home-decor,woven fiber,Nyamasheke,43500,A020
+MIR-APP-0030,Charcoal Kitenge Poncho,"Handcrafted by Iradukunda Crafts in Nyabihu district, this charcoal poncho is made from kitenge.",apparel,kitenge,Nyabihu,30500,A036
+MIR-LTH-0031,Traditional Vegetable-Tanned Leather Satchel from Nyanza,"A traditional satchel in brown vegetable-tanned leather, produced by Cyusa Leather Works using traditional Rwandan techniques.",leather,vegetable-tanned leather,Nyanza,17500,A047
+MIR-APP-0032,"Nyarugenge Dress, Brown","Made in Nyarugenge, this dress by Nsanzimana Leather Works features brown cotton finished by hand.",apparel,cotton,Nyarugenge,15500,A025
+MIR-JWL-0033,Traditional Anklet in Cow Horn,"Made in Kayonza, this anklet by Amata Coop features burgundy cow horn finished by hand.",jewellery,cow horn,Kayonza,48000,A001
+MIR-BSK-0034,Heritage Raffia Lidded Basket from Kirehe,"A heritage lidded basket in natural raffia, produced by Umuhoza Studio using traditional Rwandan techniques.",basketry,raffia,Kirehe,11000,A037
+MIR-LTH-0035,Contemporary Vegetable-Tanned Leather Pouch from Bugesera,"A contemporary pouch in natural vegetable-tanned leather, produced by Icyerekezo Studio using traditional Rwandan techniques.",leather,vegetable-tanned leather,Bugesera,61000,A049
+MIR-JWL-0036,"Burera Pendant, Natural","Handcrafted by Nshimiyimana Weavers in Burera district, this natural pendant is made from brass.",jewellery,brass,Burera,16000,A029
+MIR-APP-0037,"Gasabo Scarf, Black","Made in Gasabo, this scarf by Mugabo Workshop features black imigongo-print fabric finished by hand.",apparel,imigongo-print fabric,Gasabo,24500,A003
+MIR-BSK-0038,Rustic Plant Holder in Papyrus,"A rustic plant holder in burgundy papyrus, produced by Kamanzi Artisans using traditional Rwandan techniques.",basketry,papyrus,Nyamagabe,23500,A043
+MIR-JWL-0039,"Gicumbi Bangle, Emerald","Handcrafted by Nkurunziza Workshop in Gicumbi district, this emerald bangle is made from bone.",jewellery,bone,Gicumbi,39500,A048
+MIR-APP-0040,Traditional Poncho in Cotton,"Made in Karongi, this poncho by Kamanzi Artisans features tan cotton finished by hand.",apparel,cotton,Karongi,16000,A043
+MIR-BSK-0041,Tan Banana Fiber Serving Basket,"Handcrafted by Kamanzi Artisans in Ngoma district, this tan serving basket is made from banana fiber.",basketry,banana fiber,Ngoma,24000,A043
+MIR-LTH-0042,"Gasabo Sandal, Brown","Handcrafted by Cyusa Leather Works in Gasabo district, this brown sandal is made from cowhide.",leather,cowhide,Gasabo,78500,A047
+MIR-BSK-0043,Black Sweetgrass Plant Holder,"A handwoven plant holder in black sweetgrass, produced by Iradukunda Crafts using traditional Rwandan techniques.",basketry,sweetgrass,Rwamagana,5000,A036
+MIR-JWL-0044,"Burera Necklace, Emerald","A traditional necklace in emerald wood beads, produced by Nziza Collective using traditional Rwandan techniques.",jewellery,wood beads,Burera,48500,A011
+MIR-LTH-0045,"Huye Wallet, Tan","Made in Huye, this wallet by Murenzi Studio features tan suede finished by hand.",leather,suede,Huye,16000,A046
+MIR-APP-0046,"Nyaruguru Dress, Forest Green","A artisan dress in forest green kitenge, produced by Agaciro Designs using traditional Rwandan techniques.",apparel,kitenge,Nyaruguru,6000,A038
+MIR-BSK-0047,Rustic Papyrus Lidded Basket from Ruhango,"Handcrafted by Icyerekezo Studio in Ruhango district, this burgundy lidded basket is made from papyrus.",basketry,papyrus,Ruhango,8500,A049
+MIR-BSK-0048,Rustic Raffia Bowl from Rutsiro,"Made in Rutsiro, this bowl by Nkurunziza Workshop features burgundy raffia finished by hand.",basketry,raffia,Rutsiro,10000,A048
+MIR-LTH-0049,Handwoven Wallet in Vegetable-Tanned Leather,"Made in Nyaruguru, this wallet by Nsanzimana Leather Works features burgundy vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Nyaruguru,41000,A025
+MIR-APP-0050,Heritage Shirt in Wool Blend,"Handcrafted by Amata Coop in Gakenke district, this black shirt is made from wool blend.",apparel,wool blend,Gakenke,5500,A001
+MIR-APP-0051,Ochre Kitenge Shawl,"A handwoven shawl in ochre kitenge, produced by Nsanzimana Leather Works using traditional Rwandan techniques.",apparel,kitenge,Gakenke,8500,A025
+MIR-BSK-0052,Artisan Bowl in Sisal,"A artisan bowl in forest green sisal, produced by Umuhoza Studio using traditional Rwandan techniques.",basketry,sisal,Rusizi,18000,A037
+MIR-APP-0053,Minimalist Kitenge Wrap in Imigongo-Print Fabric,"Made in Nyamagabe, this kitenge wrap by Imvura Studio features forest green imigongo-print fabric finished by hand.",apparel,imigongo-print fabric,Nyamagabe,10500,A010
+MIR-HDC-0054,"Kirehe Wall Mask, Natural","Made in Kirehe, this wall mask by Umuhoza Studio features natural soapstone finished by hand.",home-decor,soapstone,Kirehe,57500,A037
+MIR-JWL-0055,Heritage Wood Beads Choker from Ngororero,"Handcrafted by Umuhoza Studio in Ngororero district, this black choker is made from wood beads.",jewellery,wood beads,Ngororero,41000,A037
+MIR-BSK-0056,"Burera Plant Holder, Navy","A artisan plant holder in navy sisal, produced by Kamanzi Crafts using traditional Rwandan techniques.",basketry,sisal,Burera,14000,A023
+MIR-LTH-0057,"Ngororero Pouch, Sand","Handcrafted by Nsanzimana Weavers in Ngororero district, this sand pouch is made from cowhide.",leather,cowhide,Ngororero,32500,A018
+MIR-JWL-0058,Emerald Recycled Paper Beads Earrings,"Made in Nyabihu, this earrings by Nyirahabimana Leather Works features emerald recycled paper beads finished by hand.",jewellery,recycled paper beads,Nyabihu,16000,A041
+MIR-LTH-0059,Contemporary Belt in Vegetable-Tanned Leather,"Handcrafted by Iradukunda Crafts in Burera district, this tan belt is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Burera,17000,A036
+MIR-JWL-0060,Classic Bead Bracelet in Brass,"Handcrafted by Nziza Collective in Nyaruguru district, this brown bead bracelet is made from brass.",jewellery,brass,Nyaruguru,7500,A011
+MIR-APP-0061,"Rubavu Shawl, Forest Green","Handcrafted by Ingabire Workshop in Rubavu district, this forest green shawl is made from kitenge.",apparel,kitenge,Rubavu,25000,A006
+MIR-BSK-0062,Sand Sisal Serving Basket,"Handcrafted by Urugo Makers in Ruhango district, this sand serving basket is made from sisal.",basketry,sisal,Ruhango,6500,A007
+MIR-LTH-0063,"Musanze Keyring, Burgundy","A contemporary keyring in burgundy cowhide, produced by Umuhoza Studio using traditional Rwandan techniques.",leather,cowhide,Musanze,29000,A037
+MIR-HDC-0064,Handwoven Soapstone Wall Mask from Rusizi,"Made in Rusizi, this wall mask by Icyerekezo Studio features black soapstone finished by hand.",home-decor,soapstone,Rusizi,19500,A049
+MIR-HDC-0065,Navy Soapstone Wall Mask,"A minimalist wall mask in navy soapstone, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",home-decor,soapstone,Rulindo,57500,A041
+MIR-JWL-0066,Classic Bead Bracelet in Cow Horn,"Made in Rubavu, this bead bracelet by Umuhoza Studio features emerald cow horn finished by hand.",jewellery,cow horn,Rubavu,14500,A037
+MIR-HDC-0067,Contemporary Sisal Cowhide Rug from Ngoma,"Made in Ngoma, this cowhide rug by Mugabo Artisans features charcoal sisal finished by hand.",home-decor,sisal,Ngoma,6000,A028
+MIR-LTH-0068,Refined Tote in Suede,"A refined tote in ivory suede, produced by Umuhoza Studio using traditional Rwandan techniques.",leather,suede,Kicukiro,63500,A037
+MIR-LTH-0069,"Muhanga Belt, Burgundy","Handcrafted by Urugo Makers in Muhanga district, this burgundy belt is made from full-grain leather.",leather,full-grain leather,Muhanga,77000,A007
+MIR-JWL-0070,Refined Wood Beads Earrings from Kirehe,"A refined earrings in sand wood beads, produced by Imvura Designs using traditional Rwandan techniques.",jewellery,wood beads,Kirehe,13500,A027
+MIR-BSK-0071,"Karongi Plant Holder, Navy","A rustic plant holder in navy papyrus, produced by Gatete Studio using traditional Rwandan techniques.",basketry,papyrus,Karongi,11000,A015
+MIR-APP-0072,Emerald Wool Blend Jacket,"A contemporary jacket in emerald wool blend, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",apparel,wool blend,Nyamasheke,38000,A041
+MIR-APP-0073,Emerald Imigongo-Print Fabric Skirt,"Handcrafted by Turikumwe Weavers in Rwamagana district, this emerald skirt is made from imigongo-print fabric.",apparel,imigongo-print fabric,Rwamagana,32500,A013
+MIR-APP-0074,Traditional Shirt in Linen,"Made in Nyarugenge, this shirt by Kamanzi Collective features emerald linen finished by hand.",apparel,linen,Nyarugenge,12000,A017
+MIR-LTH-0075,Charcoal Full-Grain Leather Pouch,"Handcrafted by Nziza Coop in Karongi district, this charcoal pouch is made from full-grain leather.",leather,full-grain leather,Karongi,36000,A042
+MIR-LTH-0076,Forest Green Suede Journal Cover,"A heritage journal cover in forest green suede, produced by Umuhoza Studio using traditional Rwandan techniques.",leather,suede,Kamonyi,8500,A037
+MIR-HDC-0077,"Nyanza Cushion Cover, Black","A hand-stitched cushion cover in black clay, produced by Umuhoza Studio using traditional Rwandan techniques.",home-decor,clay,Nyanza,40500,A037
+MIR-JWL-0078,"Rutsiro Earrings, Tan","Handcrafted by Agaciro Artisans in Rutsiro district, this tan earrings is made from copper.",jewellery,copper,Rutsiro,4000,A031
+MIR-HDC-0079,Brown Soapstone Table Lamp,"Made in Nyamagabe, this table lamp by Uwase Studio features brown soapstone finished by hand.",home-decor,soapstone,Nyamagabe,76500,A044
+MIR-LTH-0080,Brown Suede Wallet,"Handcrafted by Iradukunda Crafts in Rulindo district, this brown wallet is made from suede.",leather,suede,Rulindo,42000,A036
+MIR-BSK-0081,Handwoven Sweetgrass Lidded Basket from Nyarugenge,"Made in Nyarugenge, this lidded basket by Mukeshimana Collective features tan sweetgrass finished by hand.",basketry,sweetgrass,Nyarugenge,13500,A045
+MIR-LTH-0082,"Musanze Journal Cover, Burgundy","Handcrafted by Murenzi Studio in Musanze district, this burgundy journal cover is made from full-grain leather.",leather,full-grain leather,Musanze,24500,A046
+MIR-LTH-0083,Rustic Full-Grain Leather Crossbody Bag from Nyamasheke,"Made in Nyamasheke, this crossbody bag by Muhazi Leather Works features natural full-grain leather finished by hand.",leather,full-grain leather,Nyamasheke,72500,A009
+MIR-JWL-0084,Contemporary Cow Horn Choker from Kicukiro,"Made in Kicukiro, this choker by Iradukunda Crafts features charcoal cow horn finished by hand.",jewellery,cow horn,Kicukiro,21500,A036
+MIR-LTH-0085,Burgundy Suede Wallet,"A handwoven wallet in burgundy suede, produced by Inzozi Designs using traditional Rwandan techniques.",leather,suede,Nyagatare,68500,A030
+MIR-BSK-0086,Handwoven Banana Fiber Lidded Basket from Gicumbi,"Handcrafted by Icyerekezo Studio in Gicumbi district, this tan lidded basket is made from banana fiber.",basketry,banana fiber,Gicumbi,12500,A049
+MIR-HDC-0087,Classic Wooden Stool in Clay,"A classic wooden stool in forest green clay, produced by Inzozi Crafts using traditional Rwandan techniques.",home-decor,clay,Ngororero,33000,A035
+MIR-HDC-0088,Handwoven Cowhide Wooden Stool from Nyamasheke,"A handwoven wooden stool in ochre cowhide, produced by Urugo Coop using traditional Rwandan techniques.",home-decor,cowhide,Nyamasheke,9000,A039
+MIR-HDC-0089,"Ngororero Wooden Stool, Brown","Handcrafted by Icyerekezo Studio in Ngororero district, this brown wooden stool is made from cowhide.",home-decor,cowhide,Ngororero,14500,A049
+MIR-APP-0090,"Kamonyi Skirt, Brown","Handcrafted by Umuhoza Studio in Kamonyi district, this brown skirt is made from wool blend.",apparel,wool blend,Kamonyi,7000,A037
+MIR-LTH-0091,Tan Full-Grain Leather Pouch,"A rustic pouch in tan full-grain leather, produced by Nshimiyimana Weavers using traditional Rwandan techniques.",leather,full-grain leather,Rubavu,70500,A029
+MIR-BSK-0092,Heritage Papyrus Lidded Basket from Gicumbi,"Handcrafted by Ingabire Workshop in Gicumbi district, this brown lidded basket is made from papyrus.",basketry,papyrus,Gicumbi,9500,A006
+MIR-HDC-0093,"Nyanza Imigongo Panel, Black","A classic imigongo panel in black woven fiber, produced by Kamanzi Crafts using traditional Rwandan techniques.",home-decor,woven fiber,Nyanza,54000,A023
+MIR-BSK-0094,Rustic Sweetgrass Lidded Basket from Gisagara,"A rustic lidded basket in forest green sweetgrass, produced by Agaciro Artisans using traditional Rwandan techniques.",basketry,sweetgrass,Gisagara,10500,A031
+MIR-APP-0095,Traditional Imigongo-Print Fabric Shirt from Rwamagana,"Handcrafted by Turikumwe Weavers in Rwamagana district, this tan shirt is made from imigongo-print fabric.",apparel,imigongo-print fabric,Rwamagana,38000,A013
+MIR-LTH-0096,Hand-stitched Vegetable-Tanned Leather Tote from Gicumbi,"A hand-stitched tote in brown vegetable-tanned leather, produced by Mukeshimana Makers using traditional Rwandan techniques.",leather,vegetable-tanned leather,Gicumbi,70500,A021
+MIR-APP-0097,Heritage Imigongo-Print Fabric Shirt from Kirehe,"A heritage shirt in black imigongo-print fabric, produced by Icyerekezo Makers using traditional Rwandan techniques.",apparel,imigongo-print fabric,Kirehe,26000,A012
+MIR-HDC-0098,Minimalist Wooden Stool in Clay,"Handcrafted by Icyerekezo Studio in Rulindo district, this forest green wooden stool is made from clay.",home-decor,clay,Rulindo,84500,A049
+MIR-HDC-0099,Traditional Wall Mask in Carved Wood,"Made in Rwamagana, this wall mask by Icyerekezo Studio features ivory carved wood finished by hand.",home-decor,carved wood,Rwamagana,19500,A049
+MIR-JWL-0100,Refined Cuff in Recycled Paper Beads,"A refined cuff in black recycled paper beads, produced by Imvura Studio using traditional Rwandan techniques.",jewellery,recycled paper beads,Nyanza,4500,A010
+MIR-JWL-0101,Classic Bone Necklace from Nyagatare,"Made in Nyagatare, this necklace by Turikumwe Weavers features navy bone finished by hand.",jewellery,bone,Nyagatare,12000,A013
+MIR-BSK-0102,Classic Wall Plate in Sweetgrass,"Handcrafted by Nyirahabimana Leather Works in Nyarugenge district, this navy wall plate is made from sweetgrass.",basketry,sweetgrass,Nyarugenge,15000,A041
+MIR-LTH-0103,"Nyagatare Pouch, Ivory","Handcrafted by Cyusa Leather Works in Nyagatare district, this ivory pouch is made from cowhide.",leather,cowhide,Nyagatare,17000,A047
+MIR-JWL-0104,"Kirehe Pendant, Ivory","A hand-stitched pendant in ivory cow horn, produced by Kamanzi Crafts using traditional Rwandan techniques.",jewellery,cow horn,Kirehe,33000,A023
+MIR-JWL-0105,Minimalist Copper Bead Bracelet from Rutsiro,"A minimalist bead bracelet in natural copper, produced by Nsanzimana Weavers using traditional Rwandan techniques.",jewellery,copper,Rutsiro,30500,A018
+MIR-JWL-0106,Ivory Recycled Paper Beads Choker,"Made in Rulindo, this choker by Kamanzi Crafts features ivory recycled paper beads finished by hand.",jewellery,recycled paper beads,Rulindo,6000,A023
+MIR-HDC-0107,Charcoal Cowhide Tapestry,"Made in Huye, this tapestry by Uwase Studio features charcoal cowhide finished by hand.",home-decor,cowhide,Huye,89500,A044
+MIR-LTH-0108,"Rutsiro Backpack, Forest Green","A classic backpack in forest green suede, produced by Agaciro Designs using traditional Rwandan techniques.",leather,suede,Rutsiro,20000,A038
+MIR-HDC-0109,Classic Table Lamp in Clay,"A classic table lamp in emerald clay, produced by Nshimiyimana Weavers using traditional Rwandan techniques.",home-decor,clay,Kamonyi,43000,A029
+MIR-APP-0110,"Kirehe Jacket, Forest Green","Handcrafted by Ubumwe Studio in Kirehe district, this forest green jacket is made from linen.",apparel,linen,Kirehe,16500,A002
+MIR-JWL-0111,"Nyamagabe Cuff, Emerald","Handcrafted by Nsanzimana Weavers in Nyamagabe district, this emerald cuff is made from cow horn.",jewellery,cow horn,Nyamagabe,23000,A018
+MIR-HDC-0112,Emerald Soapstone Imigongo Panel,"Handcrafted by Mukeshimana Makers in Rutsiro district, this emerald imigongo panel is made from soapstone.",home-decor,soapstone,Rutsiro,74500,A021
+MIR-APP-0113,Hand-stitched Skirt in Cotton,"Made in Gakenke, this skirt by Nsanzimana Leather Works features ochre cotton finished by hand.",apparel,cotton,Gakenke,32000,A025
+MIR-JWL-0114,"Musanze Bangle, Emerald","Made in Musanze, this bangle by Nyirahabimana Leather Works features emerald wood beads finished by hand.",jewellery,wood beads,Musanze,43500,A041
+MIR-APP-0115,Natural Linen Kitenge Wrap,"Handcrafted by Nziza Coop in Kirehe district, this natural kitenge wrap is made from linen.",apparel,linen,Kirehe,36500,A042
+MIR-HDC-0116,Emerald Sisal Cushion Cover,"Made in Ngoma, this cushion cover by Gatete Workshop features emerald sisal finished by hand.",home-decor,sisal,Ngoma,60000,A050
+MIR-LTH-0117,Black Full-Grain Leather Crossbody Bag,"A heritage crossbody bag in black full-grain leather, produced by Icyerekezo Studio using traditional Rwandan techniques.",leather,full-grain leather,Nyabihu,78000,A049
+MIR-BSK-0118,Contemporary Coaster Set in Banana Fiber,"Made in Kamonyi, this coaster set by Icyerekezo Studio features black banana fiber finished by hand.",basketry,banana fiber,Kamonyi,18000,A049
+MIR-JWL-0119,"Rwamagana Cuff, Brown","Handcrafted by Kamanzi Crafts in Rwamagana district, this brown cuff is made from cow horn.",jewellery,cow horn,Rwamagana,42500,A023
+MIR-HDC-0120,"Karongi Cushion Cover, Burgundy","Made in Karongi, this cushion cover by Umuhoza Studio features burgundy carved wood finished by hand.",home-decor,carved wood,Karongi,82000,A037
+MIR-LTH-0121,Refined Satchel in Vegetable-Tanned Leather,"Made in Nyanza, this satchel by Imvura Studio features charcoal vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Nyanza,68500,A010
+MIR-APP-0122,"Nyamasheke Jacket, Ochre","A artisan jacket in ochre imigongo-print fabric, produced by Iradukunda Crafts using traditional Rwandan techniques.",apparel,imigongo-print fabric,Nyamasheke,8500,A036
+MIR-BSK-0123,"Karongi Coaster Set, Navy","Handcrafted by Umuhoza Studio in Karongi district, this navy coaster set is made from sweetgrass.",basketry,sweetgrass,Karongi,9000,A037
+MIR-BSK-0124,Artisan Storage Basket in Sweetgrass,"Handcrafted by Inzozi Designs in Burera district, this ivory storage basket is made from sweetgrass.",basketry,sweetgrass,Burera,17000,A030
+MIR-HDC-0125,"Gasabo Tapestry, Ivory","Made in Gasabo, this tapestry by Umuhoza Studio features ivory soapstone finished by hand.",home-decor,soapstone,Gasabo,36500,A037
+MIR-APP-0126,Minimalist Cotton Skirt from Nyamasheke,"Handcrafted by Iradukunda Crafts in Nyamasheke district, this tan skirt is made from cotton.",apparel,cotton,Nyamasheke,26000,A036
+MIR-LTH-0127,Hand-stitched Vegetable-Tanned Leather Satchel from Ngoma,"A hand-stitched satchel in natural vegetable-tanned leather, produced by Umuhoza Studio using traditional Rwandan techniques.",leather,vegetable-tanned leather,Ngoma,19000,A037
+MIR-BSK-0128,Artisan Raffia Storage Basket from Bugesera,"Made in Bugesera, this storage basket by Umuhoza Studio features charcoal raffia finished by hand.",basketry,raffia,Bugesera,16500,A037
+MIR-APP-0129,Artisan Wool Blend Poncho from Nyamagabe,"A artisan poncho in brown wool blend, produced by Icyerekezo Studio using traditional Rwandan techniques.",apparel,wool blend,Nyamagabe,35500,A049
+MIR-BSK-0130,"Rulindo Tray, Ochre","A contemporary tray in ochre papyrus, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,papyrus,Rulindo,6000,A049
+MIR-BSK-0131,Minimalist Banana Fiber Bowl from Nyagatare,"Made in Nyagatare, this bowl by Umuhoza Studio features natural banana fiber finished by hand.",basketry,banana fiber,Nyagatare,17000,A037
+MIR-APP-0132,Forest Green Kitenge Shawl,"Handcrafted by Icyerekezo Studio in Kicukiro district, this forest green shawl is made from kitenge.",apparel,kitenge,Kicukiro,28500,A049
+MIR-HDC-0133,Traditional Clay Soapstone Bowl from Rulindo,"Handcrafted by Gatete Studio in Rulindo district, this natural soapstone bowl is made from clay.",home-decor,clay,Rulindo,45000,A015
+MIR-LTH-0134,Heritage Journal Cover in Full-Grain Leather,"Made in Nyamasheke, this journal cover by Mugabo Artisans features ivory full-grain leather finished by hand.",leather,full-grain leather,Nyamasheke,57000,A028
+MIR-HDC-0135,Ivory Clay Candle Holder,"Made in Burera, this candle holder by Uwase Studio features ivory clay finished by hand.",home-decor,clay,Burera,76000,A044
+MIR-APP-0136,Artisan Headwrap in Cotton,"Made in Gakenke, this headwrap by Iradukunda Crafts features sand cotton finished by hand.",apparel,cotton,Gakenke,24500,A036
+MIR-APP-0137,Natural Cotton Kitenge Wrap,"Handcrafted by Urugo Makers in Huye district, this natural kitenge wrap is made from cotton.",apparel,cotton,Huye,7000,A007
+MIR-LTH-0138,Rustic Cowhide Sandal from Nyamasheke,"A rustic sandal in burgundy cowhide, produced by Nsanzimana Weavers using traditional Rwandan techniques.",leather,cowhide,Nyamasheke,15000,A018
+MIR-JWL-0139,Hand-stitched Bone Bead Bracelet from Nyarugenge,"Made in Nyarugenge, this bead bracelet by Turikumwe Collective features ivory bone finished by hand.",jewellery,bone,Nyarugenge,9000,A032
+MIR-LTH-0140,Traditional Suede Pouch from Nyagatare,"A traditional pouch in forest green suede, produced by Icyerekezo Studio using traditional Rwandan techniques.",leather,suede,Nyagatare,11000,A049
+MIR-LTH-0141,Artisan Full-Grain Leather Tote from Nyanza,"A artisan tote in navy full-grain leather, produced by Umuhoza Studio using traditional Rwandan techniques.",leather,full-grain leather,Nyanza,62000,A037
+MIR-BSK-0142,Heritage Papyrus Coaster Set from Muhanga,"A heritage coaster set in burgundy papyrus, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",basketry,papyrus,Muhanga,12000,A041
+MIR-LTH-0143,"Nyamasheke Journal Cover, Charcoal","Handcrafted by Nsanzimana Leather Works in Nyamasheke district, this charcoal journal cover is made from full-grain leather.",leather,full-grain leather,Nyamasheke,14000,A025
+MIR-APP-0144,Handwoven Shirt in Kitenge,"Made in Kamonyi, this shirt by Inzozi Crafts features ochre kitenge finished by hand.",apparel,kitenge,Kamonyi,29000,A035
+MIR-APP-0145,Traditional Wool Blend Shawl from Kirehe,"Made in Kirehe, this shawl by Uwase Studio features brown wool blend finished by hand.",apparel,wool blend,Kirehe,18500,A044
+MIR-HDC-0146,Traditional Woven Fiber Candle Holder from Rulindo,"A traditional candle holder in sand woven fiber, produced by Icyerekezo Studio using traditional Rwandan techniques.",home-decor,woven fiber,Rulindo,63500,A049
+MIR-JWL-0147,Natural Copper Choker,"A classic choker in natural copper, produced by Agaciro Designs using traditional Rwandan techniques.",jewellery,copper,Nyarugenge,29000,A038
+MIR-LTH-0148,Traditional Goatskin Pouch from Nyarugenge,"Made in Nyarugenge, this pouch by Cyusa Leather Works features emerald goatskin finished by hand.",leather,goatskin,Nyarugenge,46000,A047
+MIR-JWL-0149,"Huye Cuff, Navy","Made in Huye, this cuff by Icyerekezo Studio features navy cow horn finished by hand.",jewellery,cow horn,Huye,22000,A049
+MIR-APP-0150,"Kamonyi Skirt, Forest Green","Handcrafted by Ubumwe Collective in Kamonyi district, this forest green skirt is made from cotton.",apparel,cotton,Kamonyi,31000,A022
+MIR-BSK-0151,Contemporary Tray in Sweetgrass,"Handcrafted by Icyerekezo Studio in Karongi district, this burgundy tray is made from sweetgrass.",basketry,sweetgrass,Karongi,17500,A049
+MIR-LTH-0152,Brown Cowhide Sandal,"Made in Kayonza, this sandal by Inzozi Designs features brown cowhide finished by hand.",leather,cowhide,Kayonza,63500,A030
+MIR-APP-0153,Traditional Skirt in Imigongo-Print Fabric,"Made in Rwamagana, this skirt by Icyerekezo Studio features tan imigongo-print fabric finished by hand.",apparel,imigongo-print fabric,Rwamagana,21500,A049
+MIR-BSK-0154,Traditional Sweetgrass Agaseke Basket from Rubavu,"Handcrafted by Turikumwe Collective in Rubavu district, this brown agaseke basket is made from sweetgrass.",basketry,sweetgrass,Rubavu,13000,A032
+MIR-JWL-0155,Handwoven Copper Necklace from Gisagara,"A handwoven necklace in sand copper, produced by Habimana Coop using traditional Rwandan techniques.",jewellery,copper,Gisagara,11500,A034
+MIR-BSK-0156,"Rwamagana Tray, Tan","A minimalist tray in tan sisal, produced by Uwase Leather Works using traditional Rwandan techniques.",basketry,sisal,Rwamagana,6500,A014
+MIR-LTH-0157,Heritage Wallet in Cowhide,"A heritage wallet in forest green cowhide, produced by Turikumwe Weavers using traditional Rwandan techniques.",leather,cowhide,Nyanza,27000,A013
+MIR-BSK-0158,Handwoven Raffia Tray from Kirehe,"Made in Kirehe, this tray by Nziza Collective features sand raffia finished by hand.",basketry,raffia,Kirehe,18000,A011
+MIR-APP-0159,Minimalist Kitenge Dress from Kamonyi,"Made in Kamonyi, this dress by Urugo Coop features burgundy kitenge finished by hand.",apparel,kitenge,Kamonyi,9000,A039
+MIR-HDC-0160,Minimalist Table Lamp in Cowhide,"A minimalist table lamp in ochre cowhide, produced by Nziza Collective using traditional Rwandan techniques.",home-decor,cowhide,Ruhango,18500,A011
+MIR-APP-0161,Heritage Linen Shirt from Nyamagabe,"A heritage shirt in black linen, produced by Umuhoza Studio using traditional Rwandan techniques.",apparel,linen,Nyamagabe,38000,A037
+MIR-HDC-0162,"Bugesera Wall Mask, Brown","A rustic wall mask in brown woven fiber, produced by Imvura Weavers using traditional Rwandan techniques.",home-decor,woven fiber,Bugesera,35500,A040
+MIR-BSK-0163,Heritage Bowl in Raffia,"A heritage bowl in charcoal raffia, produced by Cyusa Leather Works using traditional Rwandan techniques.",basketry,raffia,Nyagatare,11500,A047
+MIR-BSK-0164,Artisan Papyrus Tray from Rulindo,"Made in Rulindo, this tray by Amata Weavers features natural papyrus finished by hand.",basketry,papyrus,Rulindo,24500,A024
+MIR-HDC-0165,"Rutsiro Imigongo Panel, Forest Green","A heritage imigongo panel in forest green sisal, produced by Mukeshimana Makers using traditional Rwandan techniques.",home-decor,sisal,Rutsiro,43500,A021
+MIR-HDC-0166,"Ngoma Tapestry, Charcoal","Made in Ngoma, this tapestry by Agaciro Designs features charcoal clay finished by hand.",home-decor,clay,Ngoma,74000,A038
+MIR-LTH-0167,"Kamonyi Wallet, Charcoal","A contemporary wallet in charcoal suede, produced by Urugo Coop using traditional Rwandan techniques.",leather,suede,Kamonyi,41000,A039
+MIR-LTH-0168,"Muhanga Tote, Natural","A refined tote in natural goatskin, produced by Nsanzimana Leather Works using traditional Rwandan techniques.",leather,goatskin,Muhanga,13000,A025
+MIR-APP-0169,Classic Kitenge Wrap in Cotton,"Handcrafted by Umuhoza Studio in Bugesera district, this forest green kitenge wrap is made from cotton.",apparel,cotton,Bugesera,18500,A037
+MIR-JWL-0170,Contemporary Pendant in Bone,"Made in Gicumbi, this pendant by Mukeshimana Collective features ochre bone finished by hand.",jewellery,bone,Gicumbi,27000,A045
+MIR-HDC-0171,Tan Sisal Cowhide Rug,"Made in Bugesera, this cowhide rug by Nshimiyimana Weavers features tan sisal finished by hand.",home-decor,sisal,Bugesera,9500,A029
+MIR-HDC-0172,Refined Cowhide Wooden Stool from Rubavu,"A refined wooden stool in charcoal cowhide, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",home-decor,cowhide,Rubavu,97500,A041
+MIR-APP-0173,"Kicukiro Shawl, Sand","Made in Kicukiro, this shawl by Agaciro Designs features sand wool blend finished by hand.",apparel,wool blend,Kicukiro,5500,A038
+MIR-APP-0174,Artisan Cotton Skirt from Nyamagabe,"A artisan skirt in burgundy cotton, produced by Agaciro Designs using traditional Rwandan techniques.",apparel,cotton,Nyamagabe,20500,A038
+MIR-JWL-0175,Rustic Choker in Copper,"A rustic choker in sand copper, produced by Umuhoza Crafts using traditional Rwandan techniques.",jewellery,copper,Bugesera,19500,A008
+MIR-APP-0176,"Nyamasheke Kitenge Wrap, Tan","Handcrafted by Agaciro Designs in Nyamasheke district, this tan kitenge wrap is made from wool blend.",apparel,wool blend,Nyamasheke,10000,A038
+MIR-BSK-0177,Refined Bowl in Raffia,"Handcrafted by Mugabo Artisans in Nyamasheke district, this black bowl is made from raffia.",basketry,raffia,Nyamasheke,21500,A028
+MIR-HDC-0178,Contemporary Woven Fiber Tapestry from Muhanga,"A contemporary tapestry in sand woven fiber, produced by Iradukunda Crafts using traditional Rwandan techniques.",home-decor,woven fiber,Muhanga,16000,A036
+MIR-HDC-0179,Brown Clay Cushion Cover,"A contemporary cushion cover in brown clay, produced by Byukusenge Studio using traditional Rwandan techniques.",home-decor,clay,Karongi,98000,A020
+MIR-HDC-0180,Hand-stitched Woven Fiber Wooden Stool from Gisagara,"Made in Gisagara, this wooden stool by Nziza Designs features ivory woven fiber finished by hand.",home-decor,woven fiber,Gisagara,17000,A004
+MIR-JWL-0181,Black Wood Beads Earrings,"Made in Nyabihu, this earrings by Mukeshimana Collective features black wood beads finished by hand.",jewellery,wood beads,Nyabihu,16500,A045
+MIR-APP-0182,Forest Green Imigongo-Print Fabric Dress,"A contemporary dress in forest green imigongo-print fabric, produced by Umuhoza Crafts using traditional Rwandan techniques.",apparel,imigongo-print fabric,Nyamagabe,20000,A008
+MIR-APP-0183,Heritage Wool Blend Poncho from Nyamasheke,"Handcrafted by Imvura Weavers in Nyamasheke district, this tan poncho is made from wool blend.",apparel,wool blend,Nyamasheke,26500,A040
+MIR-BSK-0184,Refined Raffia Lidded Basket from Burera,"A refined lidded basket in forest green raffia, produced by Turikumwe Collective using traditional Rwandan techniques.",basketry,raffia,Burera,12500,A032
+MIR-APP-0185,Handwoven Cotton Headwrap from Nyaruguru,"A handwoven headwrap in brown cotton, produced by Ubumwe Studio using traditional Rwandan techniques.",apparel,cotton,Nyaruguru,38000,A002
+MIR-LTH-0186,Charcoal Suede Pouch,"Made in Kicukiro, this pouch by Turikumwe Weavers features charcoal suede finished by hand.",leather,suede,Kicukiro,49500,A013
+MIR-HDC-0187,"Musanze Wall Mask, Ivory","Handcrafted by Cyusa Leather Works in Musanze district, this ivory wall mask is made from sisal.",home-decor,sisal,Musanze,45500,A047
+MIR-LTH-0188,Traditional Goatskin Tote from Ngoma,"Handcrafted by Urugo Coop in Ngoma district, this charcoal tote is made from goatskin.",leather,goatskin,Ngoma,55500,A039
+MIR-JWL-0189,"Kamonyi Ring, Forest Green","Made in Kamonyi, this ring by Iradukunda Crafts features forest green copper finished by hand.",jewellery,copper,Kamonyi,4000,A036
+MIR-JWL-0190,Artisan Anklet in Wood Beads,"Made in Gasabo, this anklet by Nziza Coop features tan wood beads finished by hand.",jewellery,wood beads,Gasabo,2000,A042
+MIR-APP-0191,Black Linen Jacket,"A refined jacket in black linen, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",apparel,linen,Kayonza,24500,A041
+MIR-JWL-0192,"Bugesera Ring, Black","Made in Bugesera, this ring by Imvura Designs features black wood beads finished by hand.",jewellery,wood beads,Bugesera,15500,A027
+MIR-APP-0193,Brown Cotton Headwrap,"Made in Rulindo, this headwrap by Amata Weavers features brown cotton finished by hand.",apparel,cotton,Rulindo,8000,A024
+MIR-APP-0194,Hand-stitched Jacket in Linen,"A hand-stitched jacket in ochre linen, produced by Umuhoza Studio using traditional Rwandan techniques.",apparel,linen,Bugesera,26500,A037
+MIR-HDC-0195,"Huye Tapestry, Charcoal","A classic tapestry in charcoal cowhide, produced by Turikumwe Studio using traditional Rwandan techniques.",home-decor,cowhide,Huye,56500,A026
+MIR-HDC-0196,"Nyabihu Candle Holder, Charcoal","A traditional candle holder in charcoal soapstone, produced by Icyerekezo Studio using traditional Rwandan techniques.",home-decor,soapstone,Nyabihu,77500,A049
+MIR-BSK-0197,Heritage Sweetgrass Plant Holder from Rulindo,"Handcrafted by Murenzi Coop in Rulindo district, this natural plant holder is made from sweetgrass.",basketry,sweetgrass,Rulindo,11500,A019
+MIR-JWL-0198,Classic Necklace in Recycled Paper Beads,"Made in Gisagara, this necklace by Icyerekezo Studio features ochre recycled paper beads finished by hand.",jewellery,recycled paper beads,Gisagara,11000,A049
+MIR-JWL-0199,"Rwamagana Necklace, Natural","Made in Rwamagana, this necklace by Agaciro Artisans features natural brass finished by hand.",jewellery,brass,Rwamagana,11500,A031
+MIR-HDC-0200,Minimalist Cowhide Rug in Clay,"Handcrafted by Umuhoza Studio in Ngoma district, this forest green cowhide rug is made from clay.",home-decor,clay,Ngoma,87500,A037
+MIR-LTH-0201,Hand-stitched Cowhide Tote from Ngoma,"Handcrafted by Muhazi Leather Works in Ngoma district, this ivory tote is made from cowhide.",leather,cowhide,Ngoma,12500,A009
+MIR-APP-0202,Sand Cotton Poncho,"Made in Ruhango, this poncho by Turikumwe Weavers features sand cotton finished by hand.",apparel,cotton,Ruhango,28000,A013
+MIR-LTH-0203,Sand Vegetable-Tanned Leather Tote,"Made in Karongi, this tote by Kamanzi Crafts features sand vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Karongi,70000,A023
+MIR-APP-0204,"Burera Scarf, Tan","A traditional scarf in tan kitenge, produced by Nziza Collective using traditional Rwandan techniques.",apparel,kitenge,Burera,19000,A011
+MIR-HDC-0205,"Musanze Wall Mask, Natural","Handcrafted by Icyerekezo Makers in Musanze district, this natural wall mask is made from clay.",home-decor,clay,Musanze,56000,A012
+MIR-JWL-0206,"Rutsiro Bangle, Navy","Made in Rutsiro, this bangle by Byukusenge Studio features navy copper finished by hand.",jewellery,copper,Rutsiro,9500,A020
+MIR-LTH-0207,Hand-stitched Keyring in Full-Grain Leather,"Handcrafted by Nsanzimana Leather Works in Nyabihu district, this sand keyring is made from full-grain leather.",leather,full-grain leather,Nyabihu,75000,A025
+MIR-HDC-0208,Burgundy Sisal Imigongo Panel,"Made in Ruhango, this imigongo panel by Gatete Studio features burgundy sisal finished by hand.",home-decor,sisal,Ruhango,7500,A015
+MIR-BSK-0209,Traditional Bowl in Raffia,"A traditional bowl in tan raffia, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,raffia,Nyaruguru,13500,A049
+MIR-HDC-0210,Navy Carved Wood Imigongo Panel,"A artisan imigongo panel in navy carved wood, produced by Turikumwe Studio using traditional Rwandan techniques.",home-decor,carved wood,Burera,73000,A026
+MIR-APP-0211,"Nyaruguru Poncho, Black","A traditional poncho in black imigongo-print fabric, produced by Umuhoza Studio using traditional Rwandan techniques.",apparel,imigongo-print fabric,Nyaruguru,36000,A037
+MIR-JWL-0212,Classic Necklace in Bone,"Made in Karongi, this necklace by Inzozi Crafts features ochre bone finished by hand.",jewellery,bone,Karongi,37500,A035
+MIR-BSK-0213,"Nyamasheke Lidded Basket, Brown","A rustic lidded basket in brown papyrus, produced by Inzozi Crafts using traditional Rwandan techniques.",basketry,papyrus,Nyamasheke,16500,A035
+MIR-BSK-0214,"Ngoma Storage Basket, Emerald","A refined storage basket in emerald papyrus, produced by Mukeshimana Makers using traditional Rwandan techniques.",basketry,papyrus,Ngoma,18500,A021
+MIR-BSK-0215,"Gasabo Storage Basket, Ivory","A contemporary storage basket in ivory raffia, produced by Cyusa Leather Works using traditional Rwandan techniques.",basketry,raffia,Gasabo,19000,A047
+MIR-BSK-0216,Heritage Banana Fiber Tray from Musanze,"A heritage tray in emerald banana fiber, produced by Urugo Workshop using traditional Rwandan techniques.",basketry,banana fiber,Musanze,11500,A016
+MIR-JWL-0217,Brown Bone Earrings,"Handcrafted by Turikumwe Weavers in Ngororero district, this brown earrings is made from bone.",jewellery,bone,Ngororero,15000,A013
+MIR-APP-0218,"Rulindo Shawl, Tan","Handcrafted by Urugo Makers in Rulindo district, this tan shawl is made from imigongo-print fabric.",apparel,imigongo-print fabric,Rulindo,18500,A007
+MIR-BSK-0219,Classic Tray in Raffia,"Handcrafted by Kamanzi Crafts in Gakenke district, this emerald tray is made from raffia.",basketry,raffia,Gakenke,18500,A023
+MIR-JWL-0220,"Gakenke Cuff, Burgundy","Handcrafted by Agaciro Artisans in Gakenke district, this burgundy cuff is made from bone.",jewellery,bone,Gakenke,20500,A031
+MIR-LTH-0221,Contemporary Cowhide Crossbody Bag from Rwamagana,"Handcrafted by Umuhoza Studio in Rwamagana district, this emerald crossbody bag is made from cowhide.",leather,cowhide,Rwamagana,58500,A037
+MIR-BSK-0222,Contemporary Lidded Basket in Sweetgrass,"Handcrafted by Umuhoza Studio in Ngororero district, this ochre lidded basket is made from sweetgrass.",basketry,sweetgrass,Ngororero,5000,A037
+MIR-BSK-0223,Artisan Raffia Wall Plate from Nyanza,"Handcrafted by Icyerekezo Studio in Nyanza district, this natural wall plate is made from raffia.",basketry,raffia,Nyanza,10500,A049
+MIR-LTH-0224,Classic Satchel in Goatskin,"Handcrafted by Ubumwe Studio in Burera district, this ivory satchel is made from goatskin.",leather,goatskin,Burera,73500,A002
+MIR-LTH-0225,Ivory Goatskin Belt,"Handcrafted by Nshimiyimana Weavers in Nyarugenge district, this ivory belt is made from goatskin.",leather,goatskin,Nyarugenge,39500,A029
+MIR-HDC-0226,Contemporary Wooden Stool in Woven Fiber,"A contemporary wooden stool in brown woven fiber, produced by Nziza Collective using traditional Rwandan techniques.",home-decor,woven fiber,Nyamasheke,10500,A011
+MIR-BSK-0227,"Karongi Storage Basket, Black","A rustic storage basket in black papyrus, produced by Murenzi Studio using traditional Rwandan techniques.",basketry,papyrus,Karongi,24500,A046
+MIR-BSK-0228,"Nyamasheke Serving Basket, Sand","Made in Nyamasheke, this serving basket by Umuhoza Crafts features sand raffia finished by hand.",basketry,raffia,Nyamasheke,10500,A008
+MIR-APP-0229,"Nyamagabe Jacket, Forest Green","A traditional jacket in forest green kitenge, produced by Habimana Coop using traditional Rwandan techniques.",apparel,kitenge,Nyamagabe,22000,A034
+MIR-BSK-0230,Minimalist Papyrus Storage Basket from Rwamagana,"Made in Rwamagana, this storage basket by Urugo Workshop features forest green papyrus finished by hand.",basketry,papyrus,Rwamagana,24500,A016
+MIR-LTH-0231,Black Full-Grain Leather Belt,"Made in Nyamasheke, this belt by Nsanzimana Leather Works features black full-grain leather finished by hand.",leather,full-grain leather,Nyamasheke,79500,A025
+MIR-APP-0232,"Kamonyi Shawl, Natural","Made in Kamonyi, this shawl by Agaciro Designs features natural kitenge finished by hand.",apparel,kitenge,Kamonyi,31000,A038
+MIR-JWL-0233,Burgundy Wood Beads Pendant,"Handcrafted by Iradukunda Crafts in Bugesera district, this burgundy pendant is made from wood beads.",jewellery,wood beads,Bugesera,28500,A036
+MIR-LTH-0234,Classic Belt in Goatskin,"Made in Gasabo, this belt by Umuhoza Studio features brown goatskin finished by hand.",leather,goatskin,Gasabo,53000,A037
+MIR-BSK-0235,Black Raffia Agaseke Basket,"Handcrafted by Umuhoza Studio in Rutsiro district, this black agaseke basket is made from raffia.",basketry,raffia,Rutsiro,7000,A037
+MIR-LTH-0236,Refined Vegetable-Tanned Leather Pouch from Kirehe,"Handcrafted by Amata Coop in Kirehe district, this natural pouch is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Kirehe,63000,A001
+MIR-JWL-0237,"Ngoma Choker, Burgundy","Made in Ngoma, this choker by Nshimiyimana Weavers features burgundy bone finished by hand.",jewellery,bone,Ngoma,15000,A029
+MIR-BSK-0238,"Gisagara Bowl, Burgundy","Made in Gisagara, this bowl by Agaciro Designs features burgundy sisal finished by hand.",basketry,sisal,Gisagara,18000,A038
+MIR-JWL-0239,Heritage Pendant in Bone,"Handcrafted by Murenzi Coop in Ngororero district, this forest green pendant is made from bone.",jewellery,bone,Ngororero,42000,A019
+MIR-JWL-0240,Heritage Recycled Paper Beads Necklace from Bugesera,"Handcrafted by Imvura Weavers in Bugesera district, this forest green necklace is made from recycled paper beads.",jewellery,recycled paper beads,Bugesera,44000,A040
+MIR-LTH-0241,Rustic Suede Pouch from Nyamasheke,"A rustic pouch in emerald suede, produced by Amata Coop using traditional Rwandan techniques.",leather,suede,Nyamasheke,14000,A001
+MIR-LTH-0242,Artisan Cowhide Keyring from Rulindo,"A artisan keyring in ivory cowhide, produced by Nziza Collective using traditional Rwandan techniques.",leather,cowhide,Rulindo,20000,A011
+MIR-BSK-0243,Emerald Banana Fiber Wall Plate,"Made in Ruhango, this wall plate by Mukeshimana Collective features emerald banana fiber finished by hand.",basketry,banana fiber,Ruhango,17000,A045
+MIR-APP-0244,Minimalist Shawl in Kitenge,"Handcrafted by Agaciro Designs in Kamonyi district, this ivory shawl is made from kitenge.",apparel,kitenge,Kamonyi,13500,A038
+MIR-LTH-0245,"Bugesera Backpack, Tan","A classic backpack in tan full-grain leather, produced by Nkurunziza Coop using traditional Rwandan techniques.",leather,full-grain leather,Bugesera,15000,A033
+MIR-APP-0246,"Nyamagabe Shirt, Brown","Handcrafted by Kamanzi Collective in Nyamagabe district, this brown shirt is made from kitenge.",apparel,kitenge,Nyamagabe,13000,A017
+MIR-JWL-0247,Forest Green Wood Beads Earrings,"Handcrafted by Byukusenge Studio in Karongi district, this forest green earrings is made from wood beads.",jewellery,wood beads,Karongi,14500,A020
+MIR-APP-0248,"Ngoma Kitenge Wrap, Tan","Made in Ngoma, this kitenge wrap by Umuhoza Studio features tan linen finished by hand.",apparel,linen,Ngoma,22500,A037
+MIR-LTH-0249,Heritage Vegetable-Tanned Leather Satchel from Gicumbi,"Handcrafted by Turikumwe Collective in Gicumbi district, this navy satchel is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Gicumbi,10500,A032
+MIR-JWL-0250,Hand-stitched Pendant in Cow Horn,"A hand-stitched pendant in ochre cow horn, produced by Urugo Coop using traditional Rwandan techniques.",jewellery,cow horn,Burera,20500,A039
+MIR-HDC-0251,Artisan Soapstone Bowl in Woven Fiber,"Made in Ruhango, this soapstone bowl by Umuhoza Studio features black woven fiber finished by hand.",home-decor,woven fiber,Ruhango,9500,A037
+MIR-BSK-0252,Contemporary Sisal Bowl from Nyamasheke,"Handcrafted by Gatete Studio in Nyamasheke district, this navy bowl is made from sisal.",basketry,sisal,Nyamasheke,16000,A015
+MIR-JWL-0253,Classic Wood Beads Earrings from Bugesera,"Made in Bugesera, this earrings by Mugabo Artisans features tan wood beads finished by hand.",jewellery,wood beads,Bugesera,23000,A028
+MIR-APP-0254,Emerald Imigongo-Print Fabric Headwrap,"A handwoven headwrap in emerald imigongo-print fabric, produced by Icyerekezo Studio using traditional Rwandan techniques.",apparel,imigongo-print fabric,Nyagatare,10500,A049
+MIR-LTH-0255,Charcoal Cowhide Satchel,"A artisan satchel in charcoal cowhide, produced by Mukeshimana Makers using traditional Rwandan techniques.",leather,cowhide,Huye,44000,A021
+MIR-BSK-0256,Rustic Storage Basket in Raffia,"Made in Nyamasheke, this storage basket by Imvura Studio features ivory raffia finished by hand.",basketry,raffia,Nyamasheke,24000,A010
+MIR-LTH-0257,Minimalist Keyring in Full-Grain Leather,"Handcrafted by Iradukunda Crafts in Gicumbi district, this natural keyring is made from full-grain leather.",leather,full-grain leather,Gicumbi,45500,A036
+MIR-LTH-0258,Handwoven Keyring in Suede,"Handcrafted by Mukeshimana Makers in Nyabihu district, this charcoal keyring is made from suede.",leather,suede,Nyabihu,66500,A021
+MIR-HDC-0259,Minimalist Soapstone Wooden Stool from Rutsiro,"Made in Rutsiro, this wooden stool by Nshimiyimana Weavers features ivory soapstone finished by hand.",home-decor,soapstone,Rutsiro,50000,A029
+MIR-LTH-0260,"Kayonza Sandal, Ivory","A minimalist sandal in ivory suede, produced by Iradukunda Crafts using traditional Rwandan techniques.",leather,suede,Kayonza,15000,A036
+MIR-JWL-0261,Refined Pendant in Cow Horn,"Handcrafted by Inzozi Designs in Nyamagabe district, this navy pendant is made from cow horn.",jewellery,cow horn,Nyamagabe,44000,A030
+MIR-LTH-0262,Ivory Goatskin Keyring,"Made in Rusizi, this keyring by Nziza Collective features ivory goatskin finished by hand.",leather,goatskin,Rusizi,29000,A011
+MIR-HDC-0263,"Kirehe Candle Holder, Burgundy","A artisan candle holder in burgundy cowhide, produced by Icyerekezo Studio using traditional Rwandan techniques.",home-decor,cowhide,Kirehe,72500,A049
+MIR-JWL-0264,Traditional Ring in Cow Horn,"Made in Muhanga, this ring by Mugabo Workshop features black cow horn finished by hand.",jewellery,cow horn,Muhanga,41000,A003
+MIR-APP-0265,"Kayonza Skirt, Ivory","Made in Kayonza, this skirt by Iradukunda Coop features ivory cotton finished by hand.",apparel,cotton,Kayonza,6500,A005
+MIR-BSK-0266,Artisan Bowl in Banana Fiber,"Handcrafted by Iradukunda Crafts in Ngororero district, this sand bowl is made from banana fiber.",basketry,banana fiber,Ngororero,19000,A036
+MIR-LTH-0267,Classic Tote in Suede,"Handcrafted by Ubumwe Collective in Nyagatare district, this ivory tote is made from suede.",leather,suede,Nyagatare,25500,A022
+MIR-BSK-0268,Charcoal Sweetgrass Agaseke Basket,"A traditional agaseke basket in charcoal sweetgrass, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,sweetgrass,Nyabihu,5000,A049
+MIR-JWL-0269,Traditional Recycled Paper Beads Choker from Musanze,"A traditional choker in tan recycled paper beads, produced by Mugabo Workshop using traditional Rwandan techniques.",jewellery,recycled paper beads,Musanze,23500,A003
+MIR-LTH-0270,"Nyagatare Wallet, Sand","Made in Nyagatare, this wallet by Murenzi Studio features sand cowhide finished by hand.",leather,cowhide,Nyagatare,12000,A046
+MIR-BSK-0271,Natural Sisal Tray,"Made in Gakenke, this tray by Ubumwe Studio features natural sisal finished by hand.",basketry,sisal,Gakenke,22500,A002
+MIR-HDC-0272,Artisan Woven Fiber Soapstone Bowl from Burera,"Handcrafted by Icyerekezo Studio in Burera district, this brown soapstone bowl is made from woven fiber.",home-decor,woven fiber,Burera,17500,A049
+MIR-APP-0273,Refined Kitenge Scarf from Kicukiro,"Handcrafted by Habimana Coop in Kicukiro district, this black scarf is made from kitenge.",apparel,kitenge,Kicukiro,7500,A034
+MIR-BSK-0274,Forest Green Papyrus Plant Holder,"A handwoven plant holder in forest green papyrus, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,papyrus,Nyamasheke,3500,A049
+MIR-HDC-0275,"Ngoma Soapstone Bowl, Burgundy","A contemporary soapstone bowl in burgundy carved wood, produced by Nsanzimana Leather Works using traditional Rwandan techniques.",home-decor,carved wood,Ngoma,72500,A025
+MIR-JWL-0276,Handwoven Cuff in Copper,"Made in Gakenke, this cuff by Umuhoza Studio features burgundy copper finished by hand.",jewellery,copper,Gakenke,22000,A037
+MIR-LTH-0277,Ochre Cowhide Satchel,"Handcrafted by Nziza Collective in Nyagatare district, this ochre satchel is made from cowhide.",leather,cowhide,Nyagatare,68500,A011
+MIR-HDC-0278,Rustic Table Lamp in Sisal,"Handcrafted by Nyirahabimana Leather Works in Kicukiro district, this sand table lamp is made from sisal.",home-decor,sisal,Kicukiro,88500,A041
+MIR-LTH-0279,Minimalist Goatskin Keyring from Karongi,"Handcrafted by Nziza Designs in Karongi district, this burgundy keyring is made from goatskin.",leather,goatskin,Karongi,73500,A004
+MIR-HDC-0280,Natural Soapstone Tapestry,"A heritage tapestry in natural soapstone, produced by Ubumwe Studio using traditional Rwandan techniques.",home-decor,soapstone,Rubavu,32000,A002
+MIR-JWL-0281,Charcoal Recycled Paper Beads Earrings,"Made in Nyanza, this earrings by Icyerekezo Studio features charcoal recycled paper beads finished by hand.",jewellery,recycled paper beads,Nyanza,35000,A049
+MIR-BSK-0282,"Gisagara Coaster Set, Black","A classic coaster set in black papyrus, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,papyrus,Gisagara,4000,A049
+MIR-APP-0283,Traditional Shawl in Cotton,"Handcrafted by Icyerekezo Studio in Rwamagana district, this natural shawl is made from cotton.",apparel,cotton,Rwamagana,31000,A049
+MIR-HDC-0284,"Nyamasheke Wall Mask, Forest Green","A handwoven wall mask in forest green clay, produced by Kamanzi Crafts using traditional Rwandan techniques.",home-decor,clay,Nyamasheke,96000,A023
+MIR-BSK-0285,Refined Agaseke Basket in Papyrus,"A refined agaseke basket in emerald papyrus, produced by Turikumwe Weavers using traditional Rwandan techniques.",basketry,papyrus,Kirehe,13500,A013
+MIR-JWL-0286,Emerald Wood Beads Pendant,"Made in Kicukiro, this pendant by Nsanzimana Leather Works features emerald wood beads finished by hand.",jewellery,wood beads,Kicukiro,21500,A025
+MIR-BSK-0287,Traditional Lidded Basket in Raffia,"Made in Rubavu, this lidded basket by Turikumwe Collective features ivory raffia finished by hand.",basketry,raffia,Rubavu,13000,A032
+MIR-BSK-0288,Traditional Banana Fiber Lidded Basket from Burera,"A traditional lidded basket in brown banana fiber, produced by Icyerekezo Studio using traditional Rwandan techniques.",basketry,banana fiber,Burera,6000,A049
+MIR-APP-0289,Ivory Linen Poncho,"Handcrafted by Turikumwe Weavers in Ruhango district, this ivory poncho is made from linen.",apparel,linen,Ruhango,30500,A013
+MIR-LTH-0290,Hand-stitched Vegetable-Tanned Leather Tote from Ngoma,"A hand-stitched tote in tan vegetable-tanned leather, produced by Agaciro Artisans using traditional Rwandan techniques.",leather,vegetable-tanned leather,Ngoma,77500,A031
+MIR-JWL-0291,"Huye Earrings, Ivory","Made in Huye, this earrings by Nziza Collective features ivory copper finished by hand.",jewellery,copper,Huye,21500,A011
+MIR-APP-0292,Refined Kitenge Wrap in Cotton,"A refined kitenge wrap in sand cotton, produced by Imvura Designs using traditional Rwandan techniques.",apparel,cotton,Nyaruguru,10000,A027
+MIR-HDC-0293,"Ngororero Wooden Stool, Ochre","Handcrafted by Ubumwe Collective in Ngororero district, this ochre wooden stool is made from woven fiber.",home-decor,woven fiber,Ngororero,32000,A022
+MIR-JWL-0294,Classic Bangle in Recycled Paper Beads,"Handcrafted by Icyerekezo Studio in Bugesera district, this forest green bangle is made from recycled paper beads.",jewellery,recycled paper beads,Bugesera,2000,A049
+MIR-BSK-0295,"Kamonyi Wall Plate, Emerald","Handcrafted by Nyirahabimana Leather Works in Kamonyi district, this emerald wall plate is made from papyrus.",basketry,papyrus,Kamonyi,23500,A041
+MIR-LTH-0296,"Huye Tote, Ochre","Handcrafted by Umuhoza Studio in Huye district, this ochre tote is made from full-grain leather.",leather,full-grain leather,Huye,75500,A037
+MIR-HDC-0297,Refined Cushion Cover in Woven Fiber,"Handcrafted by Urugo Makers in Rubavu district, this charcoal cushion cover is made from woven fiber.",home-decor,woven fiber,Rubavu,80500,A007
+MIR-APP-0298,Forest Green Wool Blend Kitenge Wrap,"A handwoven kitenge wrap in forest green wool blend, produced by Nziza Coop using traditional Rwandan techniques.",apparel,wool blend,Rubavu,11000,A042
+MIR-JWL-0299,"Nyagatare Cuff, Emerald","Handcrafted by Urugo Coop in Nyagatare district, this emerald cuff is made from cow horn.",jewellery,cow horn,Nyagatare,18000,A039
+MIR-BSK-0300,"Rwamagana Tray, Brown","Handcrafted by Turikumwe Collective in Rwamagana district, this brown tray is made from banana fiber.",basketry,banana fiber,Rwamagana,24500,A032
+MIR-LTH-0301,Contemporary Belt in Full-Grain Leather,"Handcrafted by Umuhoza Studio in Rulindo district, this charcoal belt is made from full-grain leather.",leather,full-grain leather,Rulindo,9500,A037
+MIR-APP-0302,Rustic Cotton Shirt from Gicumbi,"Handcrafted by Nziza Coop in Gicumbi district, this navy shirt is made from cotton.",apparel,cotton,Gicumbi,29000,A042
+MIR-APP-0303,Handwoven Linen Shawl from Nyarugenge,"Handcrafted by Nyirahabimana Leather Works in Nyarugenge district, this ochre shawl is made from linen.",apparel,linen,Nyarugenge,34500,A041
+MIR-BSK-0304,Minimalist Sweetgrass Storage Basket from Gisagara,"A minimalist storage basket in burgundy sweetgrass, produced by Nsanzimana Leather Works using traditional Rwandan techniques.",basketry,sweetgrass,Gisagara,11000,A025
+MIR-HDC-0305,Tan Woven Fiber Tapestry,"Made in Ruhango, this tapestry by Kamanzi Collective features tan woven fiber finished by hand.",home-decor,woven fiber,Ruhango,21500,A017
+MIR-LTH-0306,Tan Full-Grain Leather Tote,"Handcrafted by Uwase Leather Works in Rulindo district, this tan tote is made from full-grain leather.",leather,full-grain leather,Rulindo,66000,A014
+MIR-JWL-0307,Charcoal Recycled Paper Beads Earrings,"Handcrafted by Turikumwe Studio in Kayonza district, this charcoal earrings is made from recycled paper beads.",jewellery,recycled paper beads,Kayonza,25500,A026
+MIR-HDC-0308,Classic Carved Wood Cushion Cover from Burera,"Handcrafted by Icyerekezo Studio in Burera district, this ivory cushion cover is made from carved wood.",home-decor,carved wood,Burera,74500,A049
+MIR-LTH-0309,Ivory Full-Grain Leather Satchel,"A handwoven satchel in ivory full-grain leather, produced by Turikumwe Studio using traditional Rwandan techniques.",leather,full-grain leather,Nyanza,39500,A026
+MIR-LTH-0310,Ochre Full-Grain Leather Journal Cover,"Handcrafted by Icyerekezo Studio in Nyagatare district, this ochre journal cover is made from full-grain leather.",leather,full-grain leather,Nyagatare,23500,A049
+MIR-APP-0311,Minimalist Linen Skirt from Nyabihu,"Handcrafted by Iradukunda Coop in Nyabihu district, this navy skirt is made from linen.",apparel,linen,Nyabihu,13500,A005
+MIR-HDC-0312,Hand-stitched Sisal Soapstone Bowl from Gisagara,"Handcrafted by Kamanzi Collective in Gisagara district, this burgundy soapstone bowl is made from sisal.",home-decor,sisal,Gisagara,12500,A017
+MIR-HDC-0313,Burgundy Woven Fiber Tapestry,"Handcrafted by Umuhoza Studio in Rusizi district, this burgundy tapestry is made from woven fiber.",home-decor,woven fiber,Rusizi,93000,A037
+MIR-LTH-0314,Contemporary Backpack in Suede,"Made in Nyarugenge, this backpack by Icyerekezo Studio features charcoal suede finished by hand.",leather,suede,Nyarugenge,70500,A049
+MIR-HDC-0315,Refined Cowhide Rug in Woven Fiber,"Handcrafted by Nyirahabimana Leather Works in Rulindo district, this brown cowhide rug is made from woven fiber.",home-decor,woven fiber,Rulindo,57000,A041
+MIR-APP-0316,"Rusizi Skirt, Navy","A refined skirt in navy kitenge, produced by Uwase Leather Works using traditional Rwandan techniques.",apparel,kitenge,Rusizi,21500,A014
+MIR-BSK-0317,Navy Sisal Lidded Basket,"Made in Nyabihu, this lidded basket by Mukeshimana Makers features navy sisal finished by hand.",basketry,sisal,Nyabihu,4500,A021
+MIR-APP-0318,"Nyaruguru Skirt, Burgundy","Made in Nyaruguru, this skirt by Nziza Collective features burgundy linen finished by hand.",apparel,linen,Nyaruguru,24000,A011
+MIR-HDC-0319,"Bugesera Cowhide Rug, Black","Handcrafted by Urugo Coop in Bugesera district, this black cowhide rug is made from carved wood.",home-decor,carved wood,Bugesera,21500,A039
+MIR-JWL-0320,Contemporary Recycled Paper Beads Ring from Ngororero,"Made in Ngororero, this ring by Inzozi Crafts features charcoal recycled paper beads finished by hand.",jewellery,recycled paper beads,Ngororero,6500,A035
+MIR-HDC-0321,Brown Clay Tapestry,"A rustic tapestry in brown clay, produced by Umuhoza Studio using traditional Rwandan techniques.",home-decor,clay,Nyamasheke,27500,A037
+MIR-BSK-0322,Handwoven Serving Basket in Sisal,"A handwoven serving basket in natural sisal, produced by Byukusenge Studio using traditional Rwandan techniques.",basketry,sisal,Nyabihu,17000,A020
+MIR-APP-0323,"Rwamagana Headwrap, Emerald","Handcrafted by Iradukunda Crafts in Rwamagana district, this emerald headwrap is made from kitenge.",apparel,kitenge,Rwamagana,16500,A036
+MIR-BSK-0324,"Huye Lidded Basket, Ochre","Handcrafted by Gatete Studio in Huye district, this ochre lidded basket is made from papyrus.",basketry,papyrus,Huye,14000,A015
+MIR-HDC-0325,Rustic Table Lamp in Sisal,"Made in Gasabo, this table lamp by Imvura Designs features natural sisal finished by hand.",home-decor,sisal,Gasabo,47000,A027
+MIR-LTH-0326,"Kayonza Journal Cover, Tan","Handcrafted by Ubumwe Studio in Kayonza district, this tan journal cover is made from cowhide.",leather,cowhide,Kayonza,57500,A002
+MIR-APP-0327,Brown Cotton Kitenge Wrap,"Handcrafted by Amata Coop in Musanze district, this brown kitenge wrap is made from cotton.",apparel,cotton,Musanze,6500,A001
+MIR-BSK-0328,Burgundy Sweetgrass Tray,"Handcrafted by Umuhoza Studio in Gisagara district, this burgundy tray is made from sweetgrass.",basketry,sweetgrass,Gisagara,14500,A037
+MIR-LTH-0329,"Huye Satchel, Emerald","A minimalist satchel in emerald cowhide, produced by Urugo Makers using traditional Rwandan techniques.",leather,cowhide,Huye,34500,A007
+MIR-JWL-0330,"Gicumbi Necklace, Black","Handcrafted by Uwase Studio in Gicumbi district, this black necklace is made from cow horn.",jewellery,cow horn,Gicumbi,18000,A044
+MIR-LTH-0331,Heritage Vegetable-Tanned Leather Keyring from Rwamagana,"A heritage keyring in black vegetable-tanned leather, produced by Mukeshimana Collective using traditional Rwandan techniques.",leather,vegetable-tanned leather,Rwamagana,46000,A045
+MIR-APP-0332,"Muhanga Dress, Forest Green","Made in Muhanga, this dress by Umuhoza Studio features forest green wool blend finished by hand.",apparel,wool blend,Muhanga,34500,A037
+MIR-APP-0333,Refined Dress in Wool Blend,"A refined dress in sand wool blend, produced by Umuhoza Studio using traditional Rwandan techniques.",apparel,wool blend,Nyanza,5500,A037
+MIR-LTH-0334,Natural Vegetable-Tanned Leather Keyring,"Handcrafted by Nsanzimana Leather Works in Nyamasheke district, this natural keyring is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Nyamasheke,44000,A025
+MIR-HDC-0335,Handwoven Candle Holder in Woven Fiber,"A handwoven candle holder in emerald woven fiber, produced by Iradukunda Crafts using traditional Rwandan techniques.",home-decor,woven fiber,Muhanga,47000,A036
+MIR-BSK-0336,Handwoven Papyrus Tray from Bugesera,"Handcrafted by Nshimiyimana Weavers in Bugesera district, this ivory tray is made from papyrus.",basketry,papyrus,Bugesera,7000,A029
+MIR-BSK-0337,Heritage Raffia Agaseke Basket from Nyarugenge,"Made in Nyarugenge, this agaseke basket by Turikumwe Studio features forest green raffia finished by hand.",basketry,raffia,Nyarugenge,13500,A026
+MIR-LTH-0338,Artisan Satchel in Cowhide,"Made in Gasabo, this satchel by Urugo Coop features tan cowhide finished by hand.",leather,cowhide,Gasabo,60000,A039
+MIR-LTH-0339,Handwoven Suede Keyring from Ruhango,"Made in Ruhango, this keyring by Uwase Studio features black suede finished by hand.",leather,suede,Ruhango,38500,A044
+MIR-JWL-0340,Charcoal Wood Beads Ring,"Made in Gicumbi, this ring by Uwase Studio features charcoal wood beads finished by hand.",jewellery,wood beads,Gicumbi,44000,A044
+MIR-HDC-0341,Artisan Cowhide Rug in Sisal,"A artisan cowhide rug in tan sisal, produced by Nyirahabimana Leather Works using traditional Rwandan techniques.",home-decor,sisal,Kamonyi,86000,A041
+MIR-LTH-0342,"Rulindo Tote, Charcoal","Handcrafted by Gatete Studio in Rulindo district, this charcoal tote is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Rulindo,58500,A015
+MIR-APP-0343,"Nyabihu Scarf, Forest Green","Handcrafted by Iradukunda Crafts in Nyabihu district, this forest green scarf is made from cotton.",apparel,cotton,Nyabihu,28500,A036
+MIR-BSK-0344,"Muhanga Coaster Set, Natural","Handcrafted by Icyerekezo Studio in Muhanga district, this natural coaster set is made from sweetgrass.",basketry,sweetgrass,Muhanga,11500,A049
+MIR-JWL-0345,Heritage Cow Horn Ring from Kicukiro,"A heritage ring in navy cow horn, produced by Nshimiyimana Weavers using traditional Rwandan techniques.",jewellery,cow horn,Kicukiro,42500,A029
+MIR-LTH-0346,Traditional Cowhide Wallet from Nyanza,"A traditional wallet in sand cowhide, produced by Mukeshimana Collective using traditional Rwandan techniques.",leather,cowhide,Nyanza,61000,A045
+MIR-BSK-0347,"Rutsiro Lidded Basket, Charcoal","Handcrafted by Nyirahabimana Leather Works in Rutsiro district, this charcoal lidded basket is made from sisal.",basketry,sisal,Rutsiro,19000,A041
+MIR-LTH-0348,Charcoal Vegetable-Tanned Leather Pouch,"A artisan pouch in charcoal vegetable-tanned leather, produced by Inzozi Crafts using traditional Rwandan techniques.",leather,vegetable-tanned leather,Rusizi,18500,A035
+MIR-JWL-0349,Heritage Bone Bead Bracelet from Ruhango,"A heritage bead bracelet in burgundy bone, produced by Inzozi Crafts using traditional Rwandan techniques.",jewellery,bone,Ruhango,9500,A035
+MIR-HDC-0350,Traditional Carved Wood Cushion Cover from Rusizi,"Handcrafted by Imvura Designs in Rusizi district, this brown cushion cover is made from carved wood.",home-decor,carved wood,Rusizi,38000,A027
+MIR-HDC-0351,Handwoven Tapestry in Soapstone,"Handcrafted by Ubumwe Studio in Ngoma district, this natural tapestry is made from soapstone.",home-decor,soapstone,Ngoma,15000,A002
+MIR-LTH-0352,Heritage Vegetable-Tanned Leather Wallet from Huye,"Made in Huye, this wallet by Ubumwe Studio features black vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Huye,27500,A002
+MIR-LTH-0353,"Nyanza Satchel, Charcoal","Handcrafted by Iradukunda Crafts in Nyanza district, this charcoal satchel is made from goatskin.",leather,goatskin,Nyanza,31500,A036
+MIR-JWL-0354,Artisan Necklace in Copper,"A artisan necklace in brown copper, produced by Icyerekezo Makers using traditional Rwandan techniques.",jewellery,copper,Ngororero,30500,A012
+MIR-HDC-0355,Contemporary Sisal Imigongo Panel from Ngoma,"Made in Ngoma, this imigongo panel by Imvura Weavers features ochre sisal finished by hand.",home-decor,sisal,Ngoma,34500,A040
+MIR-APP-0356,"Kayonza Jacket, Sand","Handcrafted by Nshimiyimana Weavers in Kayonza district, this sand jacket is made from wool blend.",apparel,wool blend,Kayonza,10500,A029
+MIR-JWL-0357,"Gasabo Bead Bracelet, Ochre","Handcrafted by Turikumwe Studio in Gasabo district, this ochre bead bracelet is made from bone.",jewellery,bone,Gasabo,46500,A026
+MIR-HDC-0358,Ochre Clay Candle Holder,"Handcrafted by Agaciro Designs in Kicukiro district, this ochre candle holder is made from clay.",home-decor,clay,Kicukiro,31000,A038
+MIR-APP-0359,Emerald Wool Blend Jacket,"Made in Nyagatare, this jacket by Urugo Makers features emerald wool blend finished by hand.",apparel,wool blend,Nyagatare,26000,A007
+MIR-LTH-0360,Refined Full-Grain Leather Sandal from Gisagara,"A refined sandal in natural full-grain leather, produced by Nziza Coop using traditional Rwandan techniques.",leather,full-grain leather,Gisagara,69000,A042
+MIR-BSK-0361,Heritage Sweetgrass Lidded Basket from Rwamagana,"Made in Rwamagana, this lidded basket by Kamanzi Artisans features charcoal sweetgrass finished by hand.",basketry,sweetgrass,Rwamagana,12000,A043
+MIR-APP-0362,"Gisagara Kitenge Wrap, Sand","Made in Gisagara, this kitenge wrap by Inzozi Designs features sand imigongo-print fabric finished by hand.",apparel,imigongo-print fabric,Gisagara,31000,A030
+MIR-BSK-0363,Artisan Banana Fiber Agaseke Basket from Muhanga,"Handcrafted by Urugo Makers in Muhanga district, this burgundy agaseke basket is made from banana fiber.",basketry,banana fiber,Muhanga,14000,A007
+MIR-JWL-0364,Contemporary Cuff in Recycled Paper Beads,"Made in Kamonyi, this cuff by Cyusa Leather Works features forest green recycled paper beads finished by hand.",jewellery,recycled paper beads,Kamonyi,25000,A047
+MIR-LTH-0365,Black Vegetable-Tanned Leather Journal Cover,"Made in Nyaruguru, this journal cover by Turikumwe Weavers features black vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Nyaruguru,77500,A013
+MIR-APP-0366,Contemporary Shirt in Imigongo-Print Fabric,"Handcrafted by Iradukunda Crafts in Gakenke district, this forest green shirt is made from imigongo-print fabric.",apparel,imigongo-print fabric,Gakenke,12500,A036
+MIR-BSK-0367,"Ngoma Bowl, Tan","A refined bowl in tan sweetgrass, produced by Ubumwe Collective using traditional Rwandan techniques.",basketry,sweetgrass,Ngoma,5500,A022
+MIR-LTH-0368,Heritage Keyring in Goatskin,"Handcrafted by Urugo Makers in Rusizi district, this black keyring is made from goatskin.",leather,goatskin,Rusizi,21000,A007
+MIR-APP-0369,"Kicukiro Headwrap, Natural","Handcrafted by Umuhoza Studio in Kicukiro district, this natural headwrap is made from linen.",apparel,linen,Kicukiro,28000,A037
+MIR-LTH-0370,"Rulindo Backpack, Sand","Handcrafted by Icyerekezo Studio in Rulindo district, this sand backpack is made from goatskin.",leather,goatskin,Rulindo,26500,A049
+MIR-BSK-0371,Burgundy Papyrus Wall Plate,"Handcrafted by Ubumwe Collective in Nyamagabe district, this burgundy wall plate is made from papyrus.",basketry,papyrus,Nyamagabe,6000,A022
+MIR-JWL-0372,"Kayonza Choker, Burgundy","Made in Kayonza, this choker by Icyerekezo Studio features burgundy bone finished by hand.",jewellery,bone,Kayonza,14000,A049
+MIR-HDC-0373,Sand Cowhide Candle Holder,"Made in Rubavu, this candle holder by Nsanzimana Leather Works features sand cowhide finished by hand.",home-decor,cowhide,Rubavu,93000,A025
+MIR-LTH-0374,"Nyamagabe Crossbody Bag, Ivory","Handcrafted by Umuhoza Crafts in Nyamagabe district, this ivory crossbody bag is made from goatskin.",leather,goatskin,Nyamagabe,61000,A008
+MIR-APP-0375,Sand Imigongo-Print Fabric Headwrap,"Handcrafted by Umuhoza Studio in Nyamagabe district, this sand headwrap is made from imigongo-print fabric.",apparel,imigongo-print fabric,Nyamagabe,29500,A037
+MIR-BSK-0376,Navy Sisal Agaseke Basket,"A hand-stitched agaseke basket in navy sisal, produced by Iradukunda Crafts using traditional Rwandan techniques.",basketry,sisal,Nyanza,15500,A036
+MIR-APP-0377,"Kamonyi Skirt, Sand","Handcrafted by Nziza Coop in Kamonyi district, this sand skirt is made from imigongo-print fabric.",apparel,imigongo-print fabric,Kamonyi,35500,A042
+MIR-HDC-0378,"Ruhango Soapstone Bowl, Ivory","Made in Ruhango, this soapstone bowl by Icyerekezo Studio features ivory woven fiber finished by hand.",home-decor,woven fiber,Ruhango,49000,A049
+MIR-APP-0379,Artisan Cotton Headwrap from Rutsiro,"Handcrafted by Imvura Studio in Rutsiro district, this forest green headwrap is made from cotton.",apparel,cotton,Rutsiro,18500,A010
+MIR-JWL-0380,"Kamonyi Bangle, Navy","Made in Kamonyi, this bangle by Amata Weavers features navy copper finished by hand.",jewellery,copper,Kamonyi,13500,A024
+MIR-BSK-0381,"Huye Serving Basket, Black","Made in Huye, this serving basket by Agaciro Designs features black papyrus finished by hand.",basketry,papyrus,Huye,15500,A038
+MIR-LTH-0382,Refined Cowhide Tote from Nyagatare,"Made in Nyagatare, this tote by Umuhoza Studio features sand cowhide finished by hand.",leather,cowhide,Nyagatare,33000,A037
+MIR-BSK-0383,Refined Papyrus Serving Basket from Nyagatare,"Handcrafted by Kamanzi Crafts in Nyagatare district, this forest green serving basket is made from papyrus.",basketry,papyrus,Nyagatare,13000,A023
+MIR-BSK-0384,Tan Sisal Storage Basket,"Handcrafted by Umuhoza Studio in Ngororero district, this tan storage basket is made from sisal.",basketry,sisal,Ngororero,3500,A037
+MIR-JWL-0385,"Kirehe Anklet, Navy","Made in Kirehe, this anklet by Agaciro Designs features navy wood beads finished by hand.",jewellery,wood beads,Kirehe,31000,A038
+MIR-BSK-0386,Sand Banana Fiber Plant Holder,"Made in Gasabo, this plant holder by Muhazi Leather Works features sand banana fiber finished by hand.",basketry,banana fiber,Gasabo,5000,A009
+MIR-LTH-0387,Minimalist Vegetable-Tanned Leather Belt from Nyaruguru,"Handcrafted by Mugabo Workshop in Nyaruguru district, this ochre belt is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Nyaruguru,38000,A003
+MIR-HDC-0388,Heritage Sisal Wooden Stool from Rulindo,"A heritage wooden stool in emerald sisal, produced by Nziza Collective using traditional Rwandan techniques.",home-decor,sisal,Rulindo,70500,A011
+MIR-HDC-0389,Hand-stitched Carved Wood Table Lamp from Gicumbi,"Made in Gicumbi, this table lamp by Iradukunda Crafts features black carved wood finished by hand.",home-decor,carved wood,Gicumbi,32500,A036
+MIR-APP-0390,"Huye Jacket, Navy","Made in Huye, this jacket by Mugabo Artisans features navy linen finished by hand.",apparel,linen,Huye,26000,A028
+MIR-APP-0391,Handwoven Dress in Wool Blend,"Made in Kirehe, this dress by Kamanzi Collective features navy wool blend finished by hand.",apparel,wool blend,Kirehe,5000,A017
+MIR-HDC-0392,"Nyamagabe Candle Holder, Ochre","Made in Nyamagabe, this candle holder by Agaciro Designs features ochre soapstone finished by hand.",home-decor,soapstone,Nyamagabe,27500,A038
+MIR-BSK-0393,"Rubavu Agaseke Basket, Ochre","A contemporary agaseke basket in ochre sweetgrass, produced by Urugo Coop using traditional Rwandan techniques.",basketry,sweetgrass,Rubavu,12000,A039
+MIR-JWL-0394,"Kicukiro Choker, Charcoal","Handcrafted by Icyerekezo Studio in Kicukiro district, this charcoal choker is made from recycled paper beads.",jewellery,recycled paper beads,Kicukiro,20500,A049
+MIR-APP-0395,Artisan Cotton Jacket from Gicumbi,"Made in Gicumbi, this jacket by Nyirahabimana Leather Works features tan cotton finished by hand.",apparel,cotton,Gicumbi,11000,A041
+MIR-HDC-0396,Rustic Sisal Cushion Cover from Nyarugenge,"Handcrafted by Cyusa Leather Works in Nyarugenge district, this charcoal cushion cover is made from sisal.",home-decor,sisal,Nyarugenge,95500,A047
+MIR-BSK-0397,"Kamonyi Coaster Set, Natural","Handcrafted by Umuhoza Studio in Kamonyi district, this natural coaster set is made from sisal.",basketry,sisal,Kamonyi,24500,A037
+MIR-APP-0398,Forest Green Kitenge Shirt,"Handcrafted by Umuhoza Studio in Nyaruguru district, this forest green shirt is made from kitenge.",apparel,kitenge,Nyaruguru,34000,A037
+MIR-LTH-0399,Hand-stitched Vegetable-Tanned Leather Crossbody Bag from Ngororero,"Made in Ngororero, this crossbody bag by Ubumwe Collective features natural vegetable-tanned leather finished by hand.",leather,vegetable-tanned leather,Ngororero,38500,A022
+MIR-LTH-0400,Contemporary Vegetable-Tanned Leather Pouch from Rubavu,"Handcrafted by Nkurunziza Coop in Rubavu district, this ivory pouch is made from vegetable-tanned leather.",leather,vegetable-tanned leather,Rubavu,55000,A033
